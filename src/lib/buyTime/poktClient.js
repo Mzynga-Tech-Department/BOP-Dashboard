@@ -20,7 +20,7 @@
 
 const POKT_GATEWAY_URL =
   process.env.NEXT_PUBLIC_POKT_GATEWAY_URL ||
-  'https://eth-mainnet.gateway.pokt.network/v1/lb/YOUR_APP_ID';
+  'https://eth.api.pocket.network';
 
 const REQUEST_TIMEOUT_MS = 8000;
 
